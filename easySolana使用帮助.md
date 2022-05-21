@@ -55,9 +55,9 @@ sudo npm install --save @solana/web3.js
 
 sudo npm install --save @solana/spl-token
 
-sudo npm install --save @solana/wallet-adapter-wallets \\ 
+sudo npm install --save @solana/wallet-adapter-wallets  \\
 
-    @solana/wallet-adapter-base
+@solana/wallet-adapter-base
     
 ## 2  安装Rust环境
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
