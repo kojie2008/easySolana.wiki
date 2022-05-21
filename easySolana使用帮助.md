@@ -53,7 +53,7 @@ https://solanacookbook.com/#contributing   主要参考官方的这个文档进�
 ### 使用npm管理依赖包
 sudo npm install --save @solana/web3.js 
 sudo npm install --save @solana/spl-token
-sudo npm install --save @solana/wallet-adapter-wallets \
+sudo npm install --save @solana/wallet-adapter-wallets \\ 
     @solana/wallet-adapter-base
     
 ## 2  安装Rust环境
