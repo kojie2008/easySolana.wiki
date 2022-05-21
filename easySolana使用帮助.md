@@ -8,7 +8,7 @@
 
 # 科学上网
 
-对学习web3的工程师，这个是必备，不管是学习理论，了解资讯还是下载程序依赖包都是必备的，能大大提升效率
+对学习web3的工程师，这个是必备，不管是学习理论，了解资讯还是下载程序依赖包都是有需要的，能大大提升学习效率
 
 ## 1 Shadowosocks-QT5  
 
@@ -52,27 +52,38 @@ https://solanacookbook.com/#contributing   主要参考官方的这个文档进�
 
 ### 使用npm管理依赖包
 sudo npm install --save @solana/web3.js 
+
 sudo npm install --save @solana/spl-token
+
 sudo npm install --save @solana/wallet-adapter-wallets \\ 
     @solana/wallet-adapter-base
     
 ## 2  安装Rust环境
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-配置环境变量 
+配置环境变量(/etc/profile) 
+
 CARGO_HOME=~/.cargo
+
 PATH=$PATH:$CARGO_HOME/bin
+
 source /etc/profile
+
 验证查看版本 cargo --version
 
 ## 3.安装solana cli
 
 直接下载编译完版本https://github.com/solana-labs/solana/releases/tag/v1.10.17 
-下载 solana-release-x86_64-unknown-linux-gnu.tar.bz2  至/opt 目录下并解压 
-配置环境变量 
+解压solana-release-x86_64-unknown-linux-gnu.tar.bz2  至/opt 下 
+
+配置环境变量(/etc/profile) 
+
 SOLANA_HOME=/opt/solana-release
+
 PATH=$PATH:$SOLANA_HOME/bin
+
 source /etc/profile
+
 验证查看版本 solana --version  
 
 # solana 开发
