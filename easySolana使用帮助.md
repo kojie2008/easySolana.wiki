@@ -87,7 +87,11 @@ source /etc/profile
 
 验证查看版本 solana --version  
 
-# solana 开发
+
+# 开发 IDE
+使用vs code 开发，直接官网下载deb文件安装  https://code.visualstudio.com/
+
+# solana 合约开发
 
 
 
