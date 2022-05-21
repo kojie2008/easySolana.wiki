@@ -56,7 +56,6 @@ sudo npm install --save @solana/web3.js
 sudo npm install --save @solana/spl-token
 
 sudo npm install --save @solana/wallet-adapter-wallets  \\
-
 @solana/wallet-adapter-base
     
 ## 2  安装Rust环境
